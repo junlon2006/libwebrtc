@@ -1,0 +1,13 @@
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+build/
+example_simple
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
